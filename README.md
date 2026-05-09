@@ -56,6 +56,8 @@ Suggestions to improve password:
 - Add at least one special character.
 ```
 
+<img width="1600" height="900" alt="WhatsApp Image 2026-05-09 at 8 30 26 PM" src="https://github.com/user-attachments/assets/f01785da-bf73-4289-9616-8e041b596dcd" />
+
 ## Project Structure
 
 ```text
